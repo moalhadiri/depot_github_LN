@@ -1,0 +1,44 @@
+ARTICLE L/N (3D) : GMRES + ILU CONTRE SOLVEUR PARALLÈLE PETSc
+=============================================================
+Le code de l'article permet de choisir le solveur linéaire :
+  --solveur ilu    GMRES + ILU, repli LU (hybride.Solveur, celui de l'article)
+  --solveur petsc  PETSc parallèle (adaptatif/code/solveur_parallele.py) : 4 processus MPI,
+                   CG pour les systèmes symétriques (pas L, estimateur), GMRES pour Newton,
+                   préconditionneur BoomerAMG, tolérance 1e-12, repli LU.
+Rien d'autre ne change : modèle, résidu, jacobien, schémas L/N/MS-N, estimateurs, C_N, arrêt.
+(Les solveurs internes de l'estimateur (MINRES) et de C_N (LOBPCG) restent ceux de l'article.)
+
+Calculs (cluster_solveurs/taches_solveurs.txt, 106 lignes, lancés avec chaque solveur) :
+  lignes   1-20  test1, n = 5, 9, 17, 33, tau = 0.01 (LN, N, L1, L2, MSN)
+          21-40  test2, mêmes maillages
+          41-55  test1, n = 17, tau = 0.001 / 0.1 / 1
+          56-65  test3, h = 12.5 et 6.25
+          66-70  test4, n = 17
+          71     test4, flux équilibré
+          72-74  L adaptatif (test1, n = 17, tau = 1)
+          75-106 vérification : test 1 de Stokke extrudé en 3D, n = 10 ... 80 (LN, N, L1, L2)
+  La variante « code de Stokke » n'est pas relancée.
+
+Résultats : adaptatif/resultats/ilu_<série>__<K>.json et petsc_<série>__<K>.json
+Comparaison : python cluster_solveurs/comparer_solveurs.py  ->  figures_solveurs/
+
+Étapes (depuis la racine du dépôt ; PETSc installé, voir env_petsc.sh) :
+  mkdir -p logs
+  bash cluster_solveurs/verifier.sh          -> attendu : OK
+  sbatch cluster_solveurs/ilu.slurm
+  sbatch cluster_solveurs/petsc.slurm
+  bash cluster_solveurs/suivi.sh             état
+  python cluster_solveurs/comparer_solveurs.py
+
+SÉRIES RESTANTES (mêmes deux solveurs)
+  cluster_solveurs/taches_reste.txt (184 lignes) : Picard et Picard/Newton (48), maillages
+    h = 1/64 (10), compléments (114 : repli, k_est = 5, dix pas, tau intermédiaires,
+    tolérance), solutions manufacturées (11 : erreur, linéarisation, espace, temps),
+    Braudeau C^1 / C^2 (1).
+  cluster_solveurs/taches_long.txt (1 ligne) : solution manufacturée n = 65 (7 jours, 64 Go).
+  Le solveur est choisi par la variable LN_SOLVEUR (ilu / petsc), lue par hybride.py :
+  validation_LN.py et comparer_braudeau_c2.py sont inchangés (sauf --sortie ajouté à
+  comparer_braudeau_c2.py pour que les deux solveurs n'écrivent pas dans le même fichier).
+  sbatch cluster_solveurs/reste_ilu.slurm ; sbatch cluster_solveurs/reste_petsc.slurm
+  sbatch cluster_solveurs/long_ilu.slurm  ; sbatch cluster_solveurs/long_petsc.slurm
+  Résultats : adaptatif/resultats/<ilu|petsc>_<série>__reste<K>.json (et __long0)

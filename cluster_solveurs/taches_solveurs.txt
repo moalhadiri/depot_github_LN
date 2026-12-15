@@ -1,0 +1,106 @@
+test1 --n 5 --tau 0.01 --methodes LN --M 1 --sortie test1
+test1 --n 5 --tau 0.01 --methodes N --M 1 --sortie test1
+test1 --n 5 --tau 0.01 --methodes L1 --M 1 --sortie test1
+test1 --n 5 --tau 0.01 --methodes L2 --M 1 --sortie test1
+test1 --n 5 --tau 0.01 --methodes MSN --M 1 --sortie test1
+test1 --n 9 --tau 0.01 --methodes LN --M 1 --sortie test1
+test1 --n 9 --tau 0.01 --methodes N --M 1 --sortie test1
+test1 --n 9 --tau 0.01 --methodes L1 --M 1 --sortie test1
+test1 --n 9 --tau 0.01 --methodes L2 --M 1 --sortie test1
+test1 --n 9 --tau 0.01 --methodes MSN --M 1 --sortie test1
+test1 --n 17 --tau 0.01 --methodes LN --M 1 --sortie test1
+test1 --n 17 --tau 0.01 --methodes N --M 1 --sortie test1
+test1 --n 17 --tau 0.01 --methodes L1 --M 1 --sortie test1
+test1 --n 17 --tau 0.01 --methodes L2 --M 1 --sortie test1
+test1 --n 17 --tau 0.01 --methodes MSN --M 1 --sortie test1
+test1 --n 33 --tau 0.01 --methodes LN --M 1 --sortie test1
+test1 --n 33 --tau 0.01 --methodes N --M 1 --sortie test1
+test1 --n 33 --tau 0.01 --methodes L1 --M 1 --sortie test1
+test1 --n 33 --tau 0.01 --methodes L2 --M 1 --sortie test1
+test1 --n 33 --tau 0.01 --methodes MSN --M 1 --sortie test1
+test2 --n 5 --tau 0.01 --methodes LN --M 1 --sortie test2
+test2 --n 5 --tau 0.01 --methodes N --M 1 --sortie test2
+test2 --n 5 --tau 0.01 --methodes L1 --M 1 --sortie test2
+test2 --n 5 --tau 0.01 --methodes L2 --M 1 --sortie test2
+test2 --n 5 --tau 0.01 --methodes MSN --M 1 --sortie test2
+test2 --n 9 --tau 0.01 --methodes LN --M 1 --sortie test2
+test2 --n 9 --tau 0.01 --methodes N --M 1 --sortie test2
+test2 --n 9 --tau 0.01 --methodes L1 --M 1 --sortie test2
+test2 --n 9 --tau 0.01 --methodes L2 --M 1 --sortie test2
+test2 --n 9 --tau 0.01 --methodes MSN --M 1 --sortie test2
+test2 --n 17 --tau 0.01 --methodes LN --M 1 --sortie test2
+test2 --n 17 --tau 0.01 --methodes N --M 1 --sortie test2
+test2 --n 17 --tau 0.01 --methodes L1 --M 1 --sortie test2
+test2 --n 17 --tau 0.01 --methodes L2 --M 1 --sortie test2
+test2 --n 17 --tau 0.01 --methodes MSN --M 1 --sortie test2
+test2 --n 33 --tau 0.01 --methodes LN --M 1 --sortie test2
+test2 --n 33 --tau 0.01 --methodes N --M 1 --sortie test2
+test2 --n 33 --tau 0.01 --methodes L1 --M 1 --sortie test2
+test2 --n 33 --tau 0.01 --methodes L2 --M 1 --sortie test2
+test2 --n 33 --tau 0.01 --methodes MSN --M 1 --sortie test2
+test1 --n 17 --tau 0.001 --methodes LN --M 1 --sortie test1_tau
+test1 --n 17 --tau 0.001 --methodes N --M 1 --sortie test1_tau
+test1 --n 17 --tau 0.001 --methodes L1 --M 1 --sortie test1_tau
+test1 --n 17 --tau 0.001 --methodes L2 --M 1 --sortie test1_tau
+test1 --n 17 --tau 0.001 --methodes MSN --M 1 --sortie test1_tau
+test1 --n 17 --tau 0.1 --methodes LN --M 1 --sortie test1_tau
+test1 --n 17 --tau 0.1 --methodes N --M 1 --sortie test1_tau
+test1 --n 17 --tau 0.1 --methodes L1 --M 1 --sortie test1_tau
+test1 --n 17 --tau 0.1 --methodes L2 --M 1 --sortie test1_tau
+test1 --n 17 --tau 0.1 --methodes MSN --M 1 --sortie test1_tau
+test1 --n 17 --tau 1 --methodes LN --M 1 --sortie test1_tau
+test1 --n 17 --tau 1 --methodes N --M 1 --sortie test1_tau
+test1 --n 17 --tau 1 --methodes L1 --M 1 --sortie test1_tau
+test1 --n 17 --tau 1 --methodes L2 --M 1 --sortie test1_tau
+test1 --n 17 --tau 1 --methodes MSN --M 1 --sortie test1_tau
+test3 --n 12.5 --methodes LN --M 1e-5 --sortie test3
+test3 --n 12.5 --methodes N --M 1e-5 --sortie test3
+test3 --n 12.5 --methodes L1 --M 1e-5 --sortie test3
+test3 --n 12.5 --methodes L2 --M 1e-5 --sortie test3
+test3 --n 12.5 --methodes MSN --M 1e-5 --sortie test3
+test3 --n 6.25 --methodes LN --M 1e-5 --sortie test3
+test3 --n 6.25 --methodes N --M 1e-5 --sortie test3
+test3 --n 6.25 --methodes L1 --M 1e-5 --sortie test3
+test3 --n 6.25 --methodes L2 --M 1e-5 --sortie test3
+test3 --n 6.25 --methodes MSN --M 1e-5 --sortie test3
+test4 --n 17 --methodes LN --M 1 --sortie test4
+test4 --n 17 --methodes N --M 1 --sortie test4
+test4 --n 17 --methodes L1 --M 1 --sortie test4
+test4 --n 17 --methodes L2 --M 1 --sortie test4
+test4 --n 17 --methodes MSN --M 1 --sortie test4
+test4 --n 17 --methodes LN --flux --sortie test4_flux
+test1 --n 17 --tau 1 --methodes Ladapt --sortie Ladapt
+test1 --n 17 --tau 1 --methodes L1 --sortie Ladapt
+test1 --n 17 --tau 1 --methodes L2 --sortie Ladapt
+verif --n 10 --methodes LN --sortie verif
+verif --n 10 --methodes N --sortie verif
+verif --n 10 --methodes L1 --sortie verif
+verif --n 10 --methodes L2 --sortie verif
+verif --n 20 --methodes LN --sortie verif
+verif --n 20 --methodes N --sortie verif
+verif --n 20 --methodes L1 --sortie verif
+verif --n 20 --methodes L2 --sortie verif
+verif --n 30 --methodes LN --sortie verif
+verif --n 30 --methodes N --sortie verif
+verif --n 30 --methodes L1 --sortie verif
+verif --n 30 --methodes L2 --sortie verif
+verif --n 40 --methodes LN --sortie verif
+verif --n 40 --methodes N --sortie verif
+verif --n 40 --methodes L1 --sortie verif
+verif --n 40 --methodes L2 --sortie verif
+verif --n 50 --methodes LN --sortie verif
+verif --n 50 --methodes N --sortie verif
+verif --n 50 --methodes L1 --sortie verif
+verif --n 50 --methodes L2 --sortie verif
+verif --n 60 --methodes LN --sortie verif
+verif --n 60 --methodes N --sortie verif
+verif --n 60 --methodes L1 --sortie verif
+verif --n 60 --methodes L2 --sortie verif
+verif --n 70 --methodes LN --sortie verif
+verif --n 70 --methodes N --sortie verif
+verif --n 70 --methodes L1 --sortie verif
+verif --n 70 --methodes L2 --sortie verif
+verif --n 80 --methodes LN --sortie verif
+verif --n 80 --methodes N --sortie verif
+verif --n 80 --methodes L1 --sortie verif
+verif --n 80 --methodes L2 --sortie verif

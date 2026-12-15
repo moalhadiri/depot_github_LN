@@ -1,0 +1,184 @@
+adaptatif/code/lancer_LN.py verif --n 10 --tau 0.01 --methodes P --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 10 --tau 0.01 --methodes PN --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 20 --tau 0.01 --methodes P --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 20 --tau 0.01 --methodes PN --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 30 --tau 0.01 --methodes P --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 30 --tau 0.01 --methodes PN --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 40 --tau 0.01 --methodes P --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 40 --tau 0.01 --methodes PN --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 50 --tau 0.01 --methodes P --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 50 --tau 0.01 --methodes PN --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 60 --tau 0.01 --methodes P --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 60 --tau 0.01 --methodes PN --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 70 --tau 0.01 --methodes P --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 70 --tau 0.01 --methodes PN --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 80 --tau 0.01 --methodes P --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py verif --n 80 --tau 0.01 --methodes PN --sortie picard_verif_v3
+adaptatif/code/lancer_LN.py test1 --n 5 --tau 0.01 --methodes P --sortie picard_test1_v3
+adaptatif/code/lancer_LN.py test1 --n 5 --tau 0.01 --methodes PN --sortie picard_test1_v3
+adaptatif/code/lancer_LN.py test1 --n 9 --tau 0.01 --methodes P --sortie picard_test1_v3
+adaptatif/code/lancer_LN.py test1 --n 9 --tau 0.01 --methodes PN --sortie picard_test1_v3
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.01 --methodes P --sortie picard_test1_v3
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.01 --methodes PN --sortie picard_test1_v3
+adaptatif/code/lancer_LN.py test1 --n 33 --tau 0.01 --methodes P --sortie picard_test1_v3
+adaptatif/code/lancer_LN.py test1 --n 33 --tau 0.01 --methodes PN --sortie picard_test1_v3
+adaptatif/code/lancer_LN.py test1 --n 65 --tau 0.01 --methodes P --sortie picard_test1_v3
+adaptatif/code/lancer_LN.py test1 --n 65 --tau 0.01 --methodes PN --sortie picard_test1_v3
+adaptatif/code/lancer_LN.py test2 --n 5 --tau 0.01 --methodes P --sortie picard_test2_v3
+adaptatif/code/lancer_LN.py test2 --n 5 --tau 0.01 --methodes PN --sortie picard_test2_v3
+adaptatif/code/lancer_LN.py test2 --n 9 --tau 0.01 --methodes P --sortie picard_test2_v3
+adaptatif/code/lancer_LN.py test2 --n 9 --tau 0.01 --methodes PN --sortie picard_test2_v3
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.01 --methodes P --sortie picard_test2_v3
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.01 --methodes PN --sortie picard_test2_v3
+adaptatif/code/lancer_LN.py test2 --n 33 --tau 0.01 --methodes P --sortie picard_test2_v3
+adaptatif/code/lancer_LN.py test2 --n 33 --tau 0.01 --methodes PN --sortie picard_test2_v3
+adaptatif/code/lancer_LN.py test2 --n 65 --tau 0.01 --methodes P --sortie picard_test2_v3
+adaptatif/code/lancer_LN.py test2 --n 65 --tau 0.01 --methodes PN --sortie picard_test2_v3
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.001 --methodes P --sortie picard_test1_tau_v3
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.001 --methodes PN --sortie picard_test1_tau_v3
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.1 --methodes P --sortie picard_test1_tau_v3
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.1 --methodes PN --sortie picard_test1_tau_v3
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 1 --methodes P --sortie picard_test1_tau_v3
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 1 --methodes PN --sortie picard_test1_tau_v3
+adaptatif/code/lancer_LN.py test3 --n 12.5 --methodes P --sortie picard_test3_v3
+adaptatif/code/lancer_LN.py test3 --n 12.5 --methodes PN --sortie picard_test3_v3
+adaptatif/code/lancer_LN.py test3 --n 6.25 --methodes P --sortie picard_test3_v3
+adaptatif/code/lancer_LN.py test3 --n 6.25 --methodes PN --sortie picard_test3_v3
+adaptatif/code/lancer_LN.py test4 --n 17 --methodes P --sortie picard_test4_v3
+adaptatif/code/lancer_LN.py test4 --n 17 --methodes PN --sortie picard_test4_v3
+adaptatif/code/lancer_LN.py test1 --n 65 --tau 0.01 --methodes LN --M 1 --sortie test1_h64_v3
+adaptatif/code/lancer_LN.py test1 --n 65 --tau 0.01 --methodes N --M 1 --sortie test1_h64_v3
+adaptatif/code/lancer_LN.py test1 --n 65 --tau 0.01 --methodes L1 --M 1 --sortie test1_h64_v3
+adaptatif/code/lancer_LN.py test1 --n 65 --tau 0.01 --methodes L2 --M 1 --sortie test1_h64_v3
+adaptatif/code/lancer_LN.py test1 --n 65 --tau 0.01 --methodes MSN --M 1 --sortie test1_h64_v3
+adaptatif/code/lancer_LN.py test2 --n 65 --tau 0.01 --methodes LN --M 1 --sortie test2_h64_v3
+adaptatif/code/lancer_LN.py test2 --n 65 --tau 0.01 --methodes N --M 1 --sortie test2_h64_v3
+adaptatif/code/lancer_LN.py test2 --n 65 --tau 0.01 --methodes L1 --M 1 --sortie test2_h64_v3
+adaptatif/code/lancer_LN.py test2 --n 65 --tau 0.01 --methodes L2 --M 1 --sortie test2_h64_v3
+adaptatif/code/lancer_LN.py test2 --n 65 --tau 0.01 --methodes MSN --M 1 --sortie test2_h64_v3
+adaptatif/code/lancer_LN.py test1 --n 5 --tau 0.01 --methodes PN --repli L --iter_max 2000 --sortie v4_repli_test1
+adaptatif/code/lancer_LN.py test1 --n 5 --tau 0.01 --methodes MSN --repli L --iter_max 2000 --sortie v4_repli_test1
+adaptatif/code/lancer_LN.py test1 --n 9 --tau 0.01 --methodes PN --repli L --iter_max 2000 --sortie v4_repli_test1
+adaptatif/code/lancer_LN.py test1 --n 9 --tau 0.01 --methodes MSN --repli L --iter_max 2000 --sortie v4_repli_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.01 --methodes PN --repli L --iter_max 2000 --sortie v4_repli_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.01 --methodes MSN --repli L --iter_max 2000 --sortie v4_repli_test1
+adaptatif/code/lancer_LN.py test1 --n 33 --tau 0.01 --methodes PN --repli L --iter_max 2000 --sortie v4_repli_test1
+adaptatif/code/lancer_LN.py test1 --n 33 --tau 0.01 --methodes MSN --repli L --iter_max 2000 --sortie v4_repli_test1
+adaptatif/code/lancer_LN.py test1 --n 65 --tau 0.01 --methodes PN --repli L --iter_max 2000 --sortie v4_repli_test1
+adaptatif/code/lancer_LN.py test1 --n 65 --tau 0.01 --methodes MSN --repli L --iter_max 2000 --sortie v4_repli_test1
+adaptatif/code/lancer_LN.py test2 --n 5 --tau 0.01 --methodes PN --repli L --iter_max 2000 --sortie v4_repli_test2
+adaptatif/code/lancer_LN.py test2 --n 5 --tau 0.01 --methodes MSN --repli L --iter_max 2000 --sortie v4_repli_test2
+adaptatif/code/lancer_LN.py test2 --n 9 --tau 0.01 --methodes PN --repli L --iter_max 2000 --sortie v4_repli_test2
+adaptatif/code/lancer_LN.py test2 --n 9 --tau 0.01 --methodes MSN --repli L --iter_max 2000 --sortie v4_repli_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.01 --methodes PN --repli L --iter_max 2000 --sortie v4_repli_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.01 --methodes MSN --repli L --iter_max 2000 --sortie v4_repli_test2
+adaptatif/code/lancer_LN.py test2 --n 33 --tau 0.01 --methodes PN --repli L --iter_max 2000 --sortie v4_repli_test2
+adaptatif/code/lancer_LN.py test2 --n 33 --tau 0.01 --methodes MSN --repli L --iter_max 2000 --sortie v4_repli_test2
+adaptatif/code/lancer_LN.py test2 --n 65 --tau 0.01 --methodes PN --repli L --iter_max 2000 --sortie v4_repli_test2
+adaptatif/code/lancer_LN.py test2 --n 65 --tau 0.01 --methodes MSN --repli L --iter_max 2000 --sortie v4_repli_test2
+adaptatif/code/lancer_LN.py test3 --n 12.5 --methodes PN --M 1e-5 --repli L --iter_max 2000 --sortie v4_repli_test3
+adaptatif/code/lancer_LN.py test3 --n 12.5 --methodes MSN --M 1e-5 --repli L --iter_max 2000 --sortie v4_repli_test3
+adaptatif/code/lancer_LN.py test3 --n 6.25 --methodes PN --M 1e-5 --repli L --iter_max 2000 --sortie v4_repli_test3
+adaptatif/code/lancer_LN.py test3 --n 6.25 --methodes MSN --M 1e-5 --repli L --iter_max 2000 --sortie v4_repli_test3
+adaptatif/code/lancer_LN.py test4 --n 17 --methodes PN --repli L --iter_max 2000 --sortie v4_repli_test4
+adaptatif/code/lancer_LN.py test4 --n 17 --methodes MSN --repli L --iter_max 2000 --sortie v4_repli_test4
+adaptatif/code/lancer_LN.py test1 --n 5 --tau 0.01 --methodes LN --k_est 5 --iter_max 2000 --sortie v4_k5_test1
+adaptatif/code/lancer_LN.py test1 --n 5 --tau 0.01 --methodes MSN --k_est 5 --iter_max 2000 --sortie v4_k5_test1
+adaptatif/code/lancer_LN.py test1 --n 9 --tau 0.01 --methodes LN --k_est 5 --iter_max 2000 --sortie v4_k5_test1
+adaptatif/code/lancer_LN.py test1 --n 9 --tau 0.01 --methodes MSN --k_est 5 --iter_max 2000 --sortie v4_k5_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.01 --methodes LN --k_est 5 --iter_max 2000 --sortie v4_k5_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.01 --methodes MSN --k_est 5 --iter_max 2000 --sortie v4_k5_test1
+adaptatif/code/lancer_LN.py test1 --n 33 --tau 0.01 --methodes LN --k_est 5 --iter_max 2000 --sortie v4_k5_test1
+adaptatif/code/lancer_LN.py test1 --n 33 --tau 0.01 --methodes MSN --k_est 5 --iter_max 2000 --sortie v4_k5_test1
+adaptatif/code/lancer_LN.py test1 --n 65 --tau 0.01 --methodes LN --k_est 5 --iter_max 2000 --sortie v4_k5_test1
+adaptatif/code/lancer_LN.py test1 --n 65 --tau 0.01 --methodes MSN --k_est 5 --iter_max 2000 --sortie v4_k5_test1
+adaptatif/code/lancer_LN.py test2 --n 5 --tau 0.01 --methodes LN --k_est 5 --iter_max 2000 --sortie v4_k5_test2
+adaptatif/code/lancer_LN.py test2 --n 5 --tau 0.01 --methodes MSN --k_est 5 --iter_max 2000 --sortie v4_k5_test2
+adaptatif/code/lancer_LN.py test2 --n 9 --tau 0.01 --methodes LN --k_est 5 --iter_max 2000 --sortie v4_k5_test2
+adaptatif/code/lancer_LN.py test2 --n 9 --tau 0.01 --methodes MSN --k_est 5 --iter_max 2000 --sortie v4_k5_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.01 --methodes LN --k_est 5 --iter_max 2000 --sortie v4_k5_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.01 --methodes MSN --k_est 5 --iter_max 2000 --sortie v4_k5_test2
+adaptatif/code/lancer_LN.py test2 --n 33 --tau 0.01 --methodes LN --k_est 5 --iter_max 2000 --sortie v4_k5_test2
+adaptatif/code/lancer_LN.py test2 --n 33 --tau 0.01 --methodes MSN --k_est 5 --iter_max 2000 --sortie v4_k5_test2
+adaptatif/code/lancer_LN.py test2 --n 65 --tau 0.01 --methodes LN --k_est 5 --iter_max 2000 --sortie v4_k5_test2
+adaptatif/code/lancer_LN.py test2 --n 65 --tau 0.01 --methodes MSN --k_est 5 --iter_max 2000 --sortie v4_k5_test2
+adaptatif/code/lancer_LN.py test3 --n 12.5 --methodes LN --M 1e-5 --k_est 5 --iter_max 2000 --sortie v4_k5_test3
+adaptatif/code/lancer_LN.py test3 --n 12.5 --methodes MSN --M 1e-5 --k_est 5 --iter_max 2000 --sortie v4_k5_test3
+adaptatif/code/lancer_LN.py test3 --n 6.25 --methodes LN --M 1e-5 --k_est 5 --iter_max 2000 --sortie v4_k5_test3
+adaptatif/code/lancer_LN.py test3 --n 6.25 --methodes MSN --M 1e-5 --k_est 5 --iter_max 2000 --sortie v4_k5_test3
+adaptatif/code/lancer_LN.py test4 --n 17 --methodes LN --k_est 5 --iter_max 2000 --sortie v4_k5_test4
+adaptatif/code/lancer_LN.py test4 --n 17 --methodes MSN --k_est 5 --iter_max 2000 --sortie v4_k5_test4
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.01 --n_pas 10 --methodes LN --iter_max 2000 --sortie v4_pas10_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.01 --n_pas 10 --methodes N --iter_max 2000 --sortie v4_pas10_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.01 --n_pas 10 --methodes L1 --iter_max 2000 --sortie v4_pas10_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.01 --n_pas 10 --methodes L2 --iter_max 2000 --sortie v4_pas10_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.01 --n_pas 10 --methodes MSN --iter_max 2000 --sortie v4_pas10_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.01 --n_pas 10 --methodes P --iter_max 2000 --sortie v4_pas10_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.01 --n_pas 10 --methodes PN --iter_max 2000 --sortie v4_pas10_test1
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.01 --n_pas 10 --methodes LN --iter_max 2000 --sortie v4_pas10_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.01 --n_pas 10 --methodes N --iter_max 2000 --sortie v4_pas10_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.01 --n_pas 10 --methodes L1 --iter_max 2000 --sortie v4_pas10_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.01 --n_pas 10 --methodes L2 --iter_max 2000 --sortie v4_pas10_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.01 --n_pas 10 --methodes MSN --iter_max 2000 --sortie v4_pas10_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.01 --n_pas 10 --methodes P --iter_max 2000 --sortie v4_pas10_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.01 --n_pas 10 --methodes PN --iter_max 2000 --sortie v4_pas10_test2
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.2 --methodes LN --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.2 --methodes N --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.2 --methodes L1 --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.2 --methodes L2 --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.2 --methodes MSN --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.2 --methodes P --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.2 --methodes PN --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.5 --methodes LN --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.5 --methodes N --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.5 --methodes L1 --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.5 --methodes L2 --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.5 --methodes MSN --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.5 --methodes P --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test1 --n 17 --tau 0.5 --methodes PN --iter_max 2000 --sortie v4_tau_test1
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.2 --methodes LN --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.2 --methodes N --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.2 --methodes L1 --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.2 --methodes L2 --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.2 --methodes MSN --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.2 --methodes P --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.2 --methodes PN --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.5 --methodes LN --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.5 --methodes N --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.5 --methodes L1 --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.5 --methodes L2 --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.5 --methodes MSN --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.5 --methodes P --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/lancer_LN.py test2 --n 17 --tau 0.5 --methodes PN --iter_max 2000 --sortie v4_tau_test2
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes N --tol 1e-4 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes LN --tol 1e-4 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes MSN --tol 1e-4 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes L1 --tol 1e-4 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes L2 --tol 1e-4 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes N --tol 1e-5 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes LN --tol 1e-5 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes MSN --tol 1e-5 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes L1 --tol 1e-5 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes L2 --tol 1e-5 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes N --tol 1e-6 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes LN --tol 1e-6 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes MSN --tol 1e-6 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes L1 --tol 1e-6 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes L2 --tol 1e-6 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes N --tol 1e-7 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes LN --tol 1e-7 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes MSN --tol 1e-7 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes L1 --tol 1e-7 --sortie v4_tol
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --methodes L2 --tol 1e-7 --sortie v4_tol
+adaptatif/code/validation_LN.py erreur --n 5 --sortie mms_err
+adaptatif/code/validation_LN.py erreur --n 9 --sortie mms_err
+adaptatif/code/validation_LN.py erreur --n 17 --sortie mms_err
+adaptatif/code/validation_LN.py erreur --n 33 --sortie mms_err
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.01 --sortie mms_lin
+adaptatif/code/validation_LN.py linearisation --n 17 --tau 0.1 --sortie mms_lin
+adaptatif/code/validation_LN.py linearisation --n 33 --tau 0.01 --sortie mms_lin
+adaptatif/code/validation_LN.py espace --n 5 9 17 33 --n_ref 65 --tau 0.01 --sortie mms_espace
+adaptatif/code/validation_LN.py espace --n 5 9 17 33 --n_ref 65 --tau 0.001 --sortie mms_espace
+adaptatif/code/validation_LN.py temps --n 17 --sortie mms_temps
+adaptatif/code/validation_LN.py temps --n 33 --sortie mms_temps
+adaptatif/code/comparer_braudeau_c2.py --h 12.5 6.25 3.125 --sortie braudeau_c2

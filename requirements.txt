@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pytest>=7          # tests only
+# optional, parallel linear solver (--solveur petsc):
+# mpi4py
+# petsc4py
